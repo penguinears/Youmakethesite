@@ -62,7 +62,7 @@ function findBanned(text) {
 
 function showSite() {
   let body = currentCode;
-  if (findBanned(body)) body = "<p>This page was hidden because it has a banned word.</p>";
+  if (findBanned(body)) body = "<p>Some annoying perosn before you deployed code with a banned word. Press the code button below to write your own code and make this site cool agien</p>";
 
   site.srcdoc = "<!DOCTYPE html><html><head><title>Our Website</title>" +
     "<!-- whatever is deployed is what everyone sees --></head><body>" +
@@ -81,7 +81,7 @@ async function start() {
   }
 
   onValue(codeRef, snapshot => {
-    currentCode = snapshot.val() || "<h1>Nothing here yet</h1>\n<p>Press the code button to write something.</p>";
+    currentCode = snapshot.val() || "<h1>the codes blank</h1>\n<p>Press the code button write some code then press deploy.</p>";
     showSite();
   });
 }
